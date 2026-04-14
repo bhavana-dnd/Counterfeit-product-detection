@@ -1,0 +1,34 @@
+product_id,product_name,product_category,batch_id,manufacturer,shop_name,shop_type,scan_count,validity_days_left,duplicate_flag,location,latitude,longitude,regulatory_status
+P001,Paracetamol 500mg,Medicine,B001,Cipla,Apollo Pharmacy,Pharmacy,1,120,0,Chennai,13.0827,80.2707,Active
+P001,Paracetamol 500mg,Medicine,B001,Cipla,Apollo Pharmacy,Pharmacy,1,120,2,Delhi,28.7041,77.1025,Active
+P002,Face Cream,Cosmetic,B002,Nivea,Health and Glow,Cosmetic Store,5,200,1,Mumbai,19.0760,72.8777,Active
+P003,Wireless Headphones,Electronics,B003,Boat,Reliance Digital,Electronics Store,3,365,0,Delhi,28.7041,77.1025,Active
+P004,Ibuprofen 400mg,Medicine,B004,Sun Pharma,MedPlus,Pharmacy,7,15,1,Hyderabad,17.3850,78.4867,Frozen
+P005,Lipstick Matte Red,Cosmetic,B005,Lakme,Nykaa Store,Cosmetic Store,2,300,0,Bangalore,12.9716,77.5946,Active
+P006,Smart Watch X2,Electronics,B006,Noise,Croma,Electronics Store,6,250,1,Pune,18.5204,73.8567,Active
+P007,Cough Syrup,Medicine,B007,Lupin,Apollo Pharmacy,Pharmacy,1,60,0,Chennai,13.0827,80.2707,Active
+P008,Shampoo Herbal,Cosmetic,B008,Dove,Health and Glow,Cosmetic Store,4,180,0,Kolkata,22.5726,88.3639,Active
+P009,Bluetooth Speaker,Electronics,B009,JBL,Reliance Digital,Electronics Store,8,400,1,Mumbai,19.0760,72.8777,Active
+P010,Vitamin C Tablets,Medicine,B010,Dr Reddy,MedPlus,Pharmacy,2,90,0,Delhi,28.7041,77.1025,Active
+
+P011,Amoxicillin 250mg,Medicine,B011,Cipla,Apollo Pharmacy,Pharmacy,6,20,1,Chennai,13.0827,80.2707,Active
+P012,Sunscreen SPF50,Cosmetic,B012,Nivea,Nykaa Store,Cosmetic Store,2,150,0,Mumbai,19.0760,72.8777,Active
+P013,Power Bank 10000mAh,Electronics,B013,Mi,Croma,Electronics Store,4,300,0,Delhi,28.7041,77.1025,Active
+P014,Azithromycin 500mg,Medicine,B014,Sun Pharma,MedPlus,Pharmacy,9,-5,1,Hyderabad,17.3850,78.4867,Blacklisted
+P015,Face Wash Gel,Cosmetic,B015,Garnier,Health and Glow,Cosmetic Store,3,220,0,Bangalore,12.9716,77.5946,Active
+P016,Bluetooth Earbuds,Electronics,B016,Boat,Reliance Digital,Electronics Store,7,280,1,Pune,18.5204,73.8567,Active
+P017,Insulin Injection,Medicine,B017,Dr Reddy,Apollo Pharmacy,Pharmacy,5,25,1,Chennai,13.0827,80.2707,Frozen
+P018,Hair Conditioner,Cosmetic,B018,Dove,Nykaa Store,Cosmetic Store,1,180,0,Kolkata,22.5726,88.3639,Active
+P019,LED Smart TV,Electronics,B019,Samsung,Croma,Electronics Store,2,365,0,Mumbai,19.0760,72.8777,Active
+P020,Multivitamin Capsules,Medicine,B020,Lupin,MedPlus,Pharmacy,3,90,0,Delhi,28.7041,77.1025,Active
+
+P021,Metformin 500mg,Medicine,B021,Sun Pharma,Apollo Pharmacy,Pharmacy,4,180,0,Chennai,13.0827,80.2707,Active
+P022,Atorvastatin 10mg,Medicine,B022,Cipla,MedPlus,Pharmacy,7,-10,1,Hyderabad,17.3850,78.4867,Frozen
+P023,Omeprazole 20mg,Medicine,B023,Dr Reddy,Apollo Pharmacy,Pharmacy,2,120,0,Bangalore,12.9716,77.5946,Active
+P024,Cetirizine 10mg,Medicine,B024,Lupin,MedPlus,Pharmacy,5,10,1,Delhi,28.7041,77.1025,Active
+P025,Amoxicillin 500mg,Medicine,B025,Cipla,Apollo Pharmacy,Pharmacy,8,5,1,Mumbai,19.0760,72.8777,Blacklisted
+P026,Azithromycin 250mg,Medicine,B026,Sun Pharma,MedPlus,Pharmacy,3,60,0,Pune,18.5204,73.8567,Active
+P027,Paracetamol Syrup,Medicine,B027,GSK,Apollo Pharmacy,Pharmacy,1,90,0,Kolkata,22.5726,88.3639,Active
+P028,Ibuprofen Gel,Medicine,B028,Johnson & Johnson,MedPlus,Pharmacy,6,20,1,Chennai,13.0827,80.2707,Frozen
+P029,Vitamin D Capsules,Medicine,B029,Dr Reddy,Apollo Pharmacy,Pharmacy,2,150,0,Delhi,28.7041,77.1025,Active
+P030,Insulin Pen,Medicine,B030,Novo Nordisk,MedPlus,Pharmacy,9,-3,1,Hyderabad,17.3850,78.4867,Blacklisted
